@@ -1,0 +1,15 @@
+# Publish only reviewed paths. Add new public files explicitly.
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/SKILL.md
+!/agents/
+!/agents/openai.yaml
+!/references/
+!/references/patterns.md
+!/scripts/
+!/scripts/inventory.py
+!/scripts/audit.py
+!/tests/
+!/tests/test_tools.py

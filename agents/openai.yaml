@@ -1,0 +1,4 @@
+interface:
+  display_name: "Thesis Figure Composer"
+  short_description: "Arrange research plots into editable thesis figures"
+  default_prompt: "Use $thesis-figure-composer to group my plots into thesis figures and trace each panel to its source."
